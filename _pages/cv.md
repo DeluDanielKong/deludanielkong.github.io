@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Tongji University, Shanghai, China, 2021 - 2026 (expected)
+* Ph.D in Tongji University, Shanghai, China, 2021 - 2026
   - Supervisor Prof. Dr. May Li.
   - Research interest: Machine translation, ML-enhanced translation studies
 
@@ -26,31 +26,22 @@ Education
   - Research interest: Classic British literary works
 
 
-<!-- Work experience
+Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
+* Summer 2026: Lecturer/Assistant Professor
   * Github University
   * Duties includes: Updates and improvements to template
   * Supervisor: The Users
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
 
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3 -->
+* Academic writing
+* Literature management (e.g. Zotero)
+* Vibe coding and AI agents
+* Programming languages: Python, R
+* Desktop publishing: LaTeX, InDesign
 
 Publications
 ======

@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-05-01-peter-pan-translation-style
 excerpt: 'This study employs a stylometric research design to examine linguistic discrepancies and explore the relationships among three Chinese translations of Peter Pan, identifying the top 10% significant features spanning lexical, syntactic, readability, and N-gram dimensions.'
-date: 2026-05-01
+date: 2026-05-28
 venue: 'Humanities and Social Sciences Communications'
 paperurl: 'https://www.nature.com/articles/s41599-026-07761-4'
 citation: 'He, T., Kong, D., &amp; Li, B. (2026). &quot;Unveiling stylometric signatures in translated children&apos;s literature: Peter Pan in Chinese.&quot; <i>Humanities and Social Sciences Communications</i>. <b>(Corresponding author: Delu Kong)</b>'
