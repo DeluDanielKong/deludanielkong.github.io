@@ -4,6 +4,11 @@ layout: archive
 permalink: /news/
 ---
 
+- **May 28, 2026**: Thrilled to have a new paper published in [***Humanities and Social Sciences Communications***](https://www.nature.com/articles/s41599-026-07761-4) (Nature Portfolio)! 🎉 A great collaboration with [**He Ting**](https://www.researchgate.net/profile/Ting-He-55) (Southeast University) and [**Li Baohu**](https://orcid.org/0009-0001-1739-8487) (Nanjing Normal University). The paper employs a stylometric approach to examine linguistic discrepancies and stylistic features across three Chinese translations of *Peter Pan*, identifying the most discriminative lexical and N-gram features that differentiate the translators' styles — offering empirical grounding for child-oriented stylistic markers in literary translation research.
+
+- **May 20, 2025**: Successfully defended my **PhD dissertation**! 🎓 Heartfelt gratitude to my examiners: **Prof. Tao Youlan** (Fudan University), **Prof. Wang Huashu** (BFSU), **Prof. Yu Suqing** (ECUPL), **Dean Prof. Wu Yun** and **Prof. Dong Xiu** (Tongji University) for their invaluable feedback and encouragement. Special thanks also to my supervisor **Prof. Li Mei** for her unwavering guidance and support throughout my doctoral journey. 轻舟已过万重山 (Before I knew it, the skiff had passed countless mountain ranges) — a new chapter begins! [![PhD Defence](../images/phd_defence.png)](../images/phd_defence.png)
+
+
 - **April 2026**: The [**EAMT 2026 conference**](https://eamt2026.org/) will be held in Tilburg, Netherlands. And I am glad to be the Reviewer in Technical track of the conference! 
 
 - **September 5–7, 2025**: Will be presenting at the [**23rd FIT World Congress**](https://fitift.eventsair.com/fit2025/programme) in Geneva, Switzerland. Looking forward to sharing my research and engaging in discussions with fellow translation scholars!
