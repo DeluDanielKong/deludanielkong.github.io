@@ -34,7 +34,7 @@ Slides, data and tools are posted on each week's page after class. Dates below a
 | Week | Date | Topic | |
 |---|---|---|---|
 | 1 | Sep 14 | Course Orientation 课程导入 | [Week 1 →](/teaching/english-stylistics/week-01/) |
-| 2 | Sep 21 | Grammar and Style I: the clause and transitivity 小句语法与及物性 | [Week 2 →](/teaching/english-stylistics/week-02/) |
+<!-- | 2 | Sep 21 | Grammar and Style I: the clause and transitivity 小句语法与及物性 | [Week 2 →](/teaching/english-stylistics/week-02/) |
 | 3 | Sep 28 | Grammar and Style II: transitivity at work 及物性实操 | [Week 3 →](/teaching/english-stylistics/week-03/) |
 | 4 | Oct 5 | Lexis: the vocabulary of style 词汇层 | [Week 4 →](/teaching/english-stylistics/week-04/) |
 | 5 | Oct 12 | Phonology and graphology 语音层与图式层 | [Week 5 →](/teaching/english-stylistics/week-05/) |
@@ -48,4 +48,5 @@ Slides, data and tools are posted on each week's page after class. Dates below a
 | 13 | Dec 7 | Stylistic features and vectorisation 特征识别与向量化 | [Week 13 →](/teaching/english-stylistics/week-13/) |
 | 14 | Dec 14 | Machine-learning text classification 机器学习分类 | [Week 14 →](/teaching/english-stylistics/week-14/) |
 | 15 | Dec 21 | Visualisation and project clinic 可视化与项目答疑 | [Week 15 →](/teaching/english-stylistics/week-15/) |
-| 16 | Dec 28 | Final group presentations 期末小组答辩 | [Week 16 →](/teaching/english-stylistics/week-16/) |
+| 16 | Dec 28 | Final group presentations 期末小组答辩 | [Week 16 →](/teaching/english-stylistics/week-16/) | -->
+
