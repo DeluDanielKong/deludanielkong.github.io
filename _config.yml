@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Delu KONG / Personal Website"
 title_separator          : "-"
 name                     : &name "Delu KONG"
-description              : &description "personal description"
+description              : &description "Lecturer at the Faculty of Arts, Shanghai University of Electric Power"
 url                      : https://deludanielkong.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "deludanielkong/deludanielkong.github.io"
@@ -24,17 +24,17 @@ author:
   avatar           : "square_pic2.png" # URL of the avatar image
   name             : "Delu (Daniel) KONG" # Name of the author
   pronouns         : "He/Him"  
-  bio              : "PhD student in ML-enhanced translation studies" # Short bio or description
-  location         : "Belgium"
-  employer         : "Tongji University / Ghent University"
-  uri              : 'https://lt3.ugent.be/people/daniel-kong/' # Used for author profile link
+  bio              : "Lecturer in translation studies and computational linguistics" # Short bio or description
+  location         : "Shanghai"
+  employer         : "Faculty of Arts, Shanghai University of Electric Power"
+  uri              : 'https://wkxb.shiep.edu.cn/48/12/c6882a280594/page.htm' # Used for author profile link
   email            : "kongdelu2009@hotmail.com" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=LmtcG0AAAAAJ"
   impactstory      : # URL
-  orcid            : "http://orcid.org/0009-0006-9677-5258"
+  orcid            : "https://orcid.org/0009-0006-9677-5258"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : "https://www.researchgate.net/profile/Delu-Kong"

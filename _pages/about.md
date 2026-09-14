@@ -18,9 +18,11 @@ redirect_from:
   }
 </script>
 
-I am Delu (Daniel) Kong , an exchange Ph.D. student now at the LT3 Language and Translation Technology Team, Ghent University, Belgium. My research interests include machine translation, post-editing, corpus-based translation studies, and digital humanities.
+I am Delu (Daniel) Kong, a Lecturer at the Faculty of Arts, Shanghai University of Electric Power. I earned my joint Ph.D. from Tongji University and Ghent University, Belgium.
 
-I am now pursuing my doctoral studies at the School of Foreign Studies, Tongji University, China, under the supervision of [Prof. Mei LI](https://www.researchgate.net/profile/May-Li-12). And I earned my master's degree from the School of English Studies, Shanghai International Studies University. During my academic journey, I received multiple awards, including provincial-level Outstanding Graduate recognitions and fellowship awards for three consecutive years.
+My research explores the intersection of machine-learning-enhanced translation and linguistics, with a focus on machine translation post-editing, computational stylistics (stylometry), corpus-based translation studies, and digital humanities. I use Python and R for data-driven linguistic analysis, text mining, and machine learning.
+
+I teach courses including AI Translation and Post-editing, and Localization, and so on (whatever assigned to me). My academic work has appeared in journals such as *Humanities and Social Sciences Communications*, *Foreign Languages Bimonthly* (CN), *Translation Studies and Teaching* (CN), and *Digital Humanities Research* (CN). You can also find more information on my [personal profile](https://wkxb.shiep.edu.cn/48/12/c6882a280594/page.htm) and [ResearchGate](https://www.researchgate.net/profile/Delu-Kong).
 
 You can find my CV here: [Delu's CV](../assets/Daniel KONG-CV.pdf)
 

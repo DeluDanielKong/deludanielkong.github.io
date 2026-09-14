@@ -28,10 +28,10 @@ Education
 
 Work experience
 ======
-* Summer 2026: Lecturer/Assistant Professor
-  * Github University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2026 - Present: Lecturer
+  * Faculty of Arts, Shanghai University of Electric Power, Shanghai, China
+  * Teaching: AI Translation and Post-editing; Translation and Localization
+  * Research: Machine translation post-editing, computational stylometry, and quantitative translation studies
 
 
 
