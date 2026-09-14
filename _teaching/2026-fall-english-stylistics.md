@@ -34,6 +34,8 @@ Slides, data and tools are posted on each week's page after class. Dates below a
 | Week | Date | Topic | |
 |---|---|---|---|
 | 1 | Sep 14 | Course Orientation 课程导入 | [Week 1 →](/teaching/english-stylistics/week-01/) |
+
+
 <!-- | 2 | Sep 21 | Grammar and Style I: the clause and transitivity 小句语法与及物性 | [Week 2 →](/teaching/english-stylistics/week-02/) |
 | 3 | Sep 28 | Grammar and Style II: transitivity at work 及物性实操 | [Week 3 →](/teaching/english-stylistics/week-03/) |
 | 4 | Oct 5 | Lexis: the vocabulary of style 词汇层 | [Week 4 →](/teaching/english-stylistics/week-04/) |
