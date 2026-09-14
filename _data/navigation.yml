@@ -18,8 +18,8 @@ main:
   - title: "Grants"
     url: /grants/
 
-  # - title: "Teaching"
-  #   url: /teaching/    
+  - title: "Teaching"
+    url: /teaching/    
   
   - title: "Skills"
     url: /skills/
