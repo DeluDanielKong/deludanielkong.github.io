@@ -1,4 +1,4 @@
-/* Course practice and reference indexes. */
+/* Course practice and traceable exam-resource catalogue. */
 window.LEARNING_CONTENT = {
   "words": [
     {
@@ -4203,6 +4203,1302 @@ window.LEARNING_CONTENT = {
       "sourceId": "tem4-listening-d-talk",
       "lessonId": "course-d-graph-critical",
       "type": "talk-gap"
+    },
+    {
+      "id": "expanded-tem8-01",
+      "exam": "TEM8",
+      "topic": "语言知识",
+      "prompt": "Identify the best revision: The report, together with its appendices, have been submitted.",
+      "options": [
+        "replace have with has",
+        "replace together with by together",
+        "replace its with their",
+        "replace submitted with arriving"
+      ],
+      "answer": 0,
+      "explanation": "真正主语为单数 the report；together with 结构不改变主谓一致，have 应改为 has。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-02",
+      "exam": "TEM8",
+      "topic": "语言知识",
+      "prompt": "Which version avoids a dangling modifier?",
+      "options": [
+        "Having compared the two translations, a pattern became visible.",
+        "By comparing the two translations, the pattern was found.",
+        "Having compared the two translations, the researcher identified a pattern.",
+        "A pattern appeared, having compared the two translations."
+      ],
+      "answer": 2,
+      "explanation": "分词的逻辑主语必须是比较译文的人，C 的主语 researcher 合适。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-03",
+      "exam": "TEM8",
+      "topic": "语言知识",
+      "prompt": "The revised survey is intended to _____ the limitations of relying on a single measure of language proficiency.",
+      "options": [
+        "aggravate",
+        "mitigate",
+        "magnify",
+        "overlook"
+      ],
+      "answer": 1,
+      "explanation": "mitigate 意为减轻、缓解；其余选项分别为加剧、放大、忽视。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-04",
+      "exam": "TEM8",
+      "topic": "语言知识",
+      "prompt": "Choose the revision that maintains parallel syntax: The programme encourages students to formulate questions, examining evidence and to present findings.",
+      "options": [
+        "formulate questions, to examining evidence and presentation of findings",
+        "formulating questions, examining evidence and to present findings",
+        "to formulate questions, evidence examination and present findings",
+        "to formulate questions, examine evidence and present findings"
+      ],
+      "answer": 3,
+      "explanation": "三个并列动词共用 to，formulate、examine、present 结构平行。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-05",
+      "exam": "TEM8",
+      "topic": "阅读理解",
+      "prompt": "What is the primary claim of the passage?",
+      "options": [
+        "Digital archives make physical collections obsolete.",
+        "Archives should prioritise frequent local visitors.",
+        "Success measures should reflect the kinds of engagement that digital access enables.",
+        "Repeated consultation indicates insufficiently searchable records."
+      ],
+      "answer": 2,
+      "explanation": "末句表明线下人次减少与知识利用拓宽可以并存，因此评价应纳入不同参与方式。",
+      "context": "An urban archive once measured its success by visitor numbers. After digitising fragile records, however, staff noticed that readers were returning remotely to the same documents for different projects. The archive now records not only visits but also recurring consultations. A smaller number of physically present visitors may therefore coincide with a broader range of intellectual uses.",
+      "type": "reading",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-06",
+      "exam": "TEM8",
+      "topic": "阅读理解",
+      "prompt": "Which inference is best supported?",
+      "options": [
+        "The engineering estimate need not capture changes in how people use lighting.",
+        "The new lamps were less efficient than the old ones.",
+        "All neighbourhoods rejected energy conservation.",
+        "The city consumed more electricity after the replacement."
+      ],
+      "answer": 0,
+      "explanation": "行为变化（亮度和时长）说明工程测算未必覆盖行为变化；并未否认LED效率或声称耗电上升。",
+      "context": "When a city replaced all its old streetlamps with more efficient LEDs, officials predicted that electricity consumption would fall accordingly. Several neighbourhoods subsequently chose brighter lamps and longer lighting hours. Consumption still declined, but not by as much as the engineering estimate anticipated.",
+      "type": "reading",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-07",
+      "exam": "TEM8",
+      "topic": "阅读理解",
+      "prompt": "What is the writer's attitude towards positive course ratings?",
+      "options": [
+        "Unconditionally dismissive.",
+        "Cautious about treating them as evidence of intellectual independence.",
+        "Certain that they are fabricated.",
+        "Indifferent to their educational relevance."
+      ],
+      "answer": 1,
+      "explanation": "作者质疑积极评价能否证明独立思考，并非否定评价本身。",
+      "context": "At the end of each semester, the professor receives dozens of forms describing his course as engaging. Yet when students are asked to explain how a particular argument changed their understanding, their answers often repeat his own phrasing. A lively classroom, he concludes, is no guarantee of independent thinking.",
+      "type": "reading",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-08",
+      "exam": "TEM8",
+      "topic": "阅读理解",
+      "prompt": "What does the contrast between the two clocks primarily illustrate?",
+      "options": [
+        "Technological upgrades inevitably reduce safety.",
+        "Clock accuracy can be achieved through social agreement.",
+        "People cannot adapt to changes in public infrastructure.",
+        "A technically accurate device may be less useful within established social routines."
+      ],
+      "answer": 3,
+      "explanation": "旧钟技术上不准，却符合当地习惯；新钟精准但引发抱怨，突出社会语境下的实用功能。",
+      "context": "The railway station clock was always five minutes fast. Nobody repaired it: shopkeepers liked the early warning, and passengers quietly adjusted their plans. When a new digital clock appeared, precisely synchronised with the national time service, complaints began immediately. For years the old clock had told not the correct time, but the time people needed.",
+      "type": "reading",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-09",
+      "exam": "TEM8",
+      "topic": "汉译英",
+      "prompt": "选择语义最准确、表达最自然的译文：真正有价值的研究，并非总能立即得出答案，但它往往能使我们提出更好的问题。",
+      "options": [
+        "Truly valuable research may not always yield immediate answers, but it often enables us to ask better questions.",
+        "Research with true values does not immediately yield answers all the time, but it usually makes questions better.",
+        "Really valuable research cannot yield immediate answers, though it proposes better questions to us.",
+        "Valuable research always gives us better questions rather than immediate answers."
+      ],
+      "answer": 0,
+      "explanation": "A 保留“并非总能”“往往”的限定与转折；B 不自然，C、D 表述绝对化。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-10",
+      "exam": "TEM8",
+      "topic": "汉译英",
+      "prompt": "选择最能体现原文因果和指代的英译：随着新的证据不断出现，我们有必要重新审视这一假设，而不是急于否定此前的研究。",
+      "options": [
+        "Because new proofs have appeared, previous research must be denied before examining the assumption.",
+        "With new evidence appearing, the assumption is necessary for us to review, not the previous research.",
+        "As new evidence continues to emerge, we need to re-examine this hypothesis rather than hastily dismiss the earlier research.",
+        "New evidence has emerged after we denied the previous study, and the hypothesis should be re-examined."
+      ],
+      "answer": 2,
+      "explanation": "C 保留发展关系和 rather than 的对照，evidence 和 re-examine/dismiss 搭配自然。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-11",
+      "exam": "TEM8",
+      "topic": "写作与论证",
+      "prompt": "Which sentence makes the most defensible academic claim if the evidence comes from one small study?",
+      "options": [
+        "The study proves that bilingual education benefits every learner.",
+        "The findings suggest a possible benefit of bilingual education in the group studied.",
+        "The study confirms that bilingual education is universally effective.",
+        "There can be no doubt that bilingual education enhances proficiency."
+      ],
+      "answer": 1,
+      "explanation": "B 通过 suggest、possible 和 in the group studied 限定结论，其他选项过度概括。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-tem8-12",
+      "exam": "TEM8",
+      "topic": "会话语用推断",
+      "prompt": "What does the researcher imply about the report?",
+      "options": [
+        "The reviewers have rejected the statistical analysis itself.",
+        "The report is already available online.",
+        "Publication is impossible under the current conditions.",
+        "The researcher is willing to delay publication in order to improve reliability."
+      ],
+      "answer": 3,
+      "explanation": "would rather spend another week ... than rush out 表明愿意延迟发布以确保可靠性。",
+      "context": "Interviewer: Will the report be published this month? Researcher: We have finished the statistical analysis, but the reviewers raised concerns about the interpretation. I would rather spend another week checking the claims than rush out a document that needs correction later.",
+      "type": "reading",
+      "sourceId": "skills-expanded-tem8"
+    },
+    {
+      "id": "expanded-cet4-01",
+      "exam": "CET4",
+      "topic": "词汇与搭配",
+      "prompt": "The library will _____ its opening hours during the final examination week, remaining open until midnight.",
+      "options": [
+        "reduce",
+        "extend",
+        "replace",
+        "interrupt"
+      ],
+      "answer": 1,
+      "explanation": "extend opening hours 意为延长开放时间。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-02",
+      "exam": "CET4",
+      "topic": "词汇与搭配",
+      "prompt": "Before using the equipment, read the instructions carefully to avoid _____ mistakes.",
+      "options": [
+        "unnecessary",
+        "unfamiliar",
+        "unusual",
+        "unavailable"
+      ],
+      "answer": 0,
+      "explanation": "unnecessary mistakes 指不必要、可避免的错误。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-03",
+      "exam": "CET4",
+      "topic": "语境选词",
+      "prompt": "The new bus route makes the hospital more _____ to residents who do not own a car.",
+      "options": [
+        "temporary",
+        "traditional",
+        "accessible",
+        "expensive"
+      ],
+      "answer": 2,
+      "explanation": "accessible to sb. 表示对某人易于到达或使用。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-04",
+      "exam": "CET4",
+      "topic": "基础语法",
+      "prompt": "By the time we reached the station yesterday, the last train _____.",
+      "options": [
+        "will leave",
+        "leaves",
+        "is leaving",
+        "had already left"
+      ],
+      "answer": 3,
+      "explanation": "过去到站之前火车已离开，过去完成时。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-05",
+      "exam": "CET4",
+      "topic": "基础语法",
+      "prompt": "The student _____ presentation received the highest mark thanked her classmates for their help.",
+      "options": [
+        "which",
+        "whose",
+        "whom",
+        "where"
+      ],
+      "answer": 1,
+      "explanation": "whose 作定语连接 presentation 与 student。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-06",
+      "exam": "CET4",
+      "topic": "语境选词",
+      "prompt": "Regular exercise can _____ stress by helping people relax after a long day.",
+      "options": [
+        "relieve",
+        "attract",
+        "produce",
+        "recognize"
+      ],
+      "answer": 0,
+      "explanation": "relieve stress 是减轻压力的常见搭配。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-07",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "What is the main purpose of the textbook exchange?",
+      "options": [
+        "To encourage students to buy new textbooks.",
+        "To sell books on behalf of the university.",
+        "To help students share and reuse books.",
+        "To provide space for private tutoring."
+      ],
+      "answer": 2,
+      "explanation": "末段指出节省费用并延长教材使用寿命。",
+      "context": "A university recently placed a shelf of second-hand textbooks near its student centre. Students can leave any book they no longer need and take one for free. At first, the shelf was almost empty. Then volunteers visited several classrooms and explained how the exchange worked. Within two weeks, more than a hundred books had been donated. According to the organisers, the project saves students money and gives useful materials a longer life. They now hope to add a separate shelf for course notes, but they will only do so if enough students are willing to manage it.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-08",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "What change followed the volunteers' visits to classrooms?",
+      "options": [
+        "The student centre closed.",
+        "The price of textbooks increased.",
+        "Students stopped borrowing books.",
+        "The number of donated books rose."
+      ],
+      "answer": 3,
+      "explanation": "宣传后两周内捐赠量超过100本。",
+      "context": "A university recently placed a shelf of second-hand textbooks near its student centre. Students can leave any book they no longer need and take one for free. At first, the shelf was almost empty. Then volunteers visited several classrooms and explained how the exchange worked. Within two weeks, more than a hundred books had been donated. According to the organisers, the project saves students money and gives useful materials a longer life. They now hope to add a separate shelf for course notes, but they will only do so if enough students are willing to manage it.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-09",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "Under what condition will a shelf for course notes be added?",
+      "options": [
+        "Enough students agree to help manage it.",
+        "Every student donates at least one textbook.",
+        "Teachers provide all of the course notes.",
+        "The university builds a new student centre."
+      ],
+      "answer": 0,
+      "explanation": "结句明确条件是有足够学生愿意管理。",
+      "context": "A university recently placed a shelf of second-hand textbooks near its student centre. Students can leave any book they no longer need and take one for free. At first, the shelf was almost empty. Then volunteers visited several classrooms and explained how the exchange worked. Within two weeks, more than a hundred books had been donated. According to the organisers, the project saves students money and gives useful materials a longer life. They now hope to add a separate shelf for course notes, but they will only do so if enough students are willing to manage it.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-10",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "Why did telephone calls increase during the first month?",
+      "options": [
+        "People preferred to complain about new fees.",
+        "The centre had changed its opening hours.",
+        "Some visitors needed help with the booking system.",
+        "The website became temporarily unavailable."
+      ],
+      "answer": 2,
+      "explanation": "许多来电者需要协助创建账户。",
+      "context": "When a small town introduced an online booking system for its sports centre, staff expected visitors to stop calling the reception desk. In the first month, however, calls actually increased. Many callers wanted someone to explain how to create an account. The centre responded by holding two short training sessions and displaying simple instructions next to the entrance. Calls then began to fall, although the centre kept its telephone booking option for people without internet access. Staff concluded that the new system worked best when it was offered alongside, rather than in place of, personal support.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-11",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "Why did the sports centre retain telephone booking?",
+      "options": [
+        "To charge visitors more.",
+        "To serve people lacking internet access.",
+        "To collect more personal information.",
+        "To reduce the number of sports activities."
+      ],
+      "answer": 1,
+      "explanation": "电话预约满足无法上网的人群。",
+      "context": "When a small town introduced an online booking system for its sports centre, staff expected visitors to stop calling the reception desk. In the first month, however, calls actually increased. Many callers wanted someone to explain how to create an account. The centre responded by holding two short training sessions and displaying simple instructions next to the entrance. Calls then began to fall, although the centre kept its telephone booking option for people without internet access. Staff concluded that the new system worked best when it was offered alongside, rather than in place of, personal support.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet4-12",
+      "exam": "CET4",
+      "topic": "阅读理解",
+      "prompt": "What lesson did the staff learn?",
+      "options": [
+        "Online services should be introduced without explanation.",
+        "Everyone should be required to use new technology.",
+        "Telephone booking should always be the main method.",
+        "Digital services are more effective with personal support."
+      ],
+      "answer": 3,
+      "explanation": "新系统应与人工支持并行使用，而非完全替代。",
+      "context": "When a small town introduced an online booking system for its sports centre, staff expected visitors to stop calling the reception desk. In the first month, however, calls actually increased. Many callers wanted someone to explain how to create an account. The centre responded by holding two short training sessions and displaying simple instructions next to the entrance. Calls then began to fall, although the centre kept its telephone booking option for people without internet access. Staff concluded that the new system worked best when it was offered alongside, rather than in place of, personal support.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet4"
+    },
+    {
+      "id": "expanded-cet6-01",
+      "exam": "CET6",
+      "topic": "词汇与搭配",
+      "prompt": "The new evidence did not overturn the previous findings; it _____ them by showing when the earlier conclusion was valid.",
+      "options": [
+        "contradicted",
+        "qualified",
+        "discarded",
+        "outweighed"
+      ],
+      "answer": 1,
+      "explanation": "qualify 表示给结论增加限制条件，使其更准确而非推翻。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-02",
+      "exam": "CET6",
+      "topic": "语境选词",
+      "prompt": "Because the survey attracted an unusually large number of environmentally conscious residents, the researchers warned against _____ the results to the population as a whole.",
+      "options": [
+        "generalising",
+        "withholding",
+        "resolving",
+        "compressing"
+      ],
+      "answer": 0,
+      "explanation": "generalise results to a population 指将样本结果推广至总体。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-03",
+      "exam": "CET6",
+      "topic": "语境选词",
+      "prompt": "The report recommends _____ measures rather than sweeping reforms, since the available evidence is limited to a few specific problems.",
+      "options": [
+        "arbitrary",
+        "irreversible",
+        "targeted",
+        "uniform"
+      ],
+      "answer": 2,
+      "explanation": "targeted measures 指针对具体问题的措施。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-04",
+      "exam": "CET6",
+      "topic": "基础语法",
+      "prompt": "Only after the data had been checked against the original records _____ the team release its report.",
+      "options": [
+        "had",
+        "have",
+        "does",
+        "did"
+      ],
+      "answer": 3,
+      "explanation": "Only + 时间状语位于句首，主句部分倒装，过去时用 did。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-05",
+      "exam": "CET6",
+      "topic": "基础语法",
+      "prompt": "The researchers have not established whether the observed improvement would have occurred _____ the intervention.",
+      "options": [
+        "owing to",
+        "in the absence of",
+        "in view of",
+        "on behalf of"
+      ],
+      "answer": 1,
+      "explanation": "in the absence of 表示缺少某事物时；讨论无干预时是否也会改善。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-06",
+      "exam": "CET6",
+      "topic": "语境选词",
+      "prompt": "The policy is _____ in principle, but its success depends on whether local institutions have the resources to implement it.",
+      "options": [
+        "feasible",
+        "obsolete",
+        "redundant",
+        "ambiguous"
+      ],
+      "answer": 0,
+      "explanation": "feasible 表示可行，后文强调资源条件。",
+      "context": "",
+      "type": "skill",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-07",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "What prevented officials from drawing a firm causal conclusion from the first study?",
+      "options": [
+        "Participants had been assigned entirely at random.",
+        "Households received information only once.",
+        "Other factors might explain the observed decline.",
+        "The city collected no water-consumption data."
+      ],
+      "answer": 2,
+      "explanation": "自愿参与选择偏差、湿润天气都可能解释用水下降。",
+      "context": "A city introduced a voluntary scheme under which households receive weekly reports comparing their water consumption with that of similar homes. After six months, the participating households used less water on average than they had before the scheme. Yet the city was reluctant to claim a causal effect. Participants had enrolled voluntarily, which meant that the scheme might have attracted residents already determined to conserve water. Moreover, the first comparison was made during a period of unusually wet weather. Officials therefore proposed a second study in which invitations would be distributed randomly, with consumption monitored over a longer interval. The aim was not to deny the initial result but to distinguish the influence of the reports from factors unrelated to the intervention.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-08",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "What was one purpose of distributing invitations randomly in the proposed study?",
+      "options": [
+        "To ensure that all households used identical amounts of water.",
+        "To reduce the influence of residents' willingness to enrol on the allocation of invitations.",
+        "To exclude residents interested in water conservation.",
+        "To guarantee that future weather would be consistent."
+      ],
+      "answer": 1,
+      "explanation": "随机分配邀请减小自选择影响，不保证天气一致或所有人参与。",
+      "context": "A city introduced a voluntary scheme under which households receive weekly reports comparing their water consumption with that of similar homes. After six months, the participating households used less water on average than they had before the scheme. Yet the city was reluctant to claim a causal effect. Participants had enrolled voluntarily, which meant that the scheme might have attracted residents already determined to conserve water. Moreover, the first comparison was made during a period of unusually wet weather. Officials therefore proposed a second study in which invitations would be distributed randomly, with consumption monitored over a longer interval. The aim was not to deny the initial result but to distinguish the influence of the reports from factors unrelated to the intervention.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-09",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "Which statement best describes the officials' attitude to the initial findings?",
+      "options": [
+        "They considered the findings entirely worthless.",
+        "They believed a larger reduction was impossible.",
+        "They regarded the findings as conclusive proof.",
+        "They considered the findings encouraging but not conclusive."
+      ],
+      "answer": 3,
+      "explanation": "不否定初步结果，但希望区分干预与无关因素。",
+      "context": "A city introduced a voluntary scheme under which households receive weekly reports comparing their water consumption with that of similar homes. After six months, the participating households used less water on average than they had before the scheme. Yet the city was reluctant to claim a causal effect. Participants had enrolled voluntarily, which meant that the scheme might have attracted residents already determined to conserve water. Moreover, the first comparison was made during a period of unusually wet weather. Officials therefore proposed a second study in which invitations would be distributed randomly, with consumption monitored over a longer interval. The aim was not to deny the initial result but to distinguish the influence of the reports from factors unrelated to the intervention.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-10",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "What is the main weakness of measuring only the time needed to produce a first draft?",
+      "options": [
+        "It may overlook extra work transferred to others.",
+        "It makes all employees less skilled at writing.",
+        "It cannot identify any change in drafting time.",
+        "It overestimates the need to define document types."
+      ],
+      "answer": 0,
+      "explanation": "初稿速度可能掩盖其他人员核查来源的额外工作。",
+      "context": "Small businesses often evaluate a new digital tool by measuring how quickly employees complete a task. This measure appears objective, yet it may miss consequences that emerge later. A drafting assistant, for example, can make the first version of a document faster to produce, while creating additional work for the colleague responsible for checking sources. A study of the drafting department alone might then record a productivity gain even if the organisation as a whole spends more time on the final document. To evaluate a tool responsibly, firms need to define the unit of analysis in advance and examine the work that has been displaced as well as the work that has been eliminated. This does not mean rejecting speed as a metric; it means treating speed as one element of a broader account of performance.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-11",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "What does 'displaced' most nearly mean in the passage?",
+      "options": [
+        "Made entirely unnecessary.",
+        "Transferred to another stage or person.",
+        "Returned unchanged to the customer.",
+        "Continuously increased."
+      ],
+      "answer": 1,
+      "explanation": "displaced 与 eliminated 对比，意为工作转移至另一环节或人员。",
+      "context": "Small businesses often evaluate a new digital tool by measuring how quickly employees complete a task. This measure appears objective, yet it may miss consequences that emerge later. A drafting assistant, for example, can make the first version of a document faster to produce, while creating additional work for the colleague responsible for checking sources. A study of the drafting department alone might then record a productivity gain even if the organisation as a whole spends more time on the final document. To evaluate a tool responsibly, firms need to define the unit of analysis in advance and examine the work that has been displaced as well as the work that has been eliminated. This does not mean rejecting speed as a metric; it means treating speed as one element of a broader account of performance.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "expanded-cet6-12",
+      "exam": "CET6",
+      "topic": "阅读理解",
+      "prompt": "Which recommendation best reflects the author's view?",
+      "options": [
+        "Ban digital drafting tools for all firms.",
+        "Use speed as the only objective measure.",
+        "Measure the complete workflow, considering speed alongside other effects.",
+        "Focus exclusively on the employee who checks sources."
+      ],
+      "answer": 2,
+      "explanation": "作者主张考虑整体流程，将速度与其他影响一起评估。",
+      "context": "Small businesses often evaluate a new digital tool by measuring how quickly employees complete a task. This measure appears objective, yet it may miss consequences that emerge later. A drafting assistant, for example, can make the first version of a document faster to produce, while creating additional work for the colleague responsible for checking sources. A study of the drafting department alone might then record a productivity gain even if the organisation as a whole spends more time on the final document. To evaluate a tool responsibly, firms need to define the unit of analysis in advance and examine the work that has been displaced as well as the work that has been eliminated. This does not mean rejecting speed as a metric; it means treating speed as one element of a broader account of performance.",
+      "type": "reading",
+      "sourceId": "skills-expanded-cet6"
+    },
+    {
+      "id": "gaokao-expanded-01",
+      "exam": "GAOKAO",
+      "topic": "语言知识",
+      "type": "grammar",
+      "prompt": "When the bell rang, the students ______ their group discussion for nearly an hour.",
+      "options": [
+        "have held",
+        "had been holding",
+        "are holding",
+        "will hold"
+      ],
+      "answer": 1,
+      "explanation": "过去某一时刻前已持续近一小时，用过去完成进行时。",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-02",
+      "exam": "GAOKAO",
+      "topic": "语言知识",
+      "type": "grammar",
+      "prompt": "The research team chose a site ______ a wide range of plants could be observed throughout the year.",
+      "options": [
+        "which",
+        "what",
+        "where",
+        "whose"
+      ],
+      "answer": 2,
+      "explanation": "地点先行词site，在定语从句中作地点状语，用where。",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-03",
+      "exam": "GAOKAO",
+      "topic": "语言知识",
+      "type": "grammar",
+      "prompt": "______ the instructions carefully, Mia was able to assemble the model without asking for help.",
+      "options": [
+        "Having read",
+        "To be read",
+        "Being read",
+        "Having been read"
+      ],
+      "answer": 0,
+      "explanation": "read发生在主句assemble之前，且逻辑主语Mia主动执行，使用having read。",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-04",
+      "exam": "GAOKAO",
+      "topic": "语言知识",
+      "type": "grammar",
+      "prompt": "It is important that each member ______ the final report before it is submitted.",
+      "options": [
+        "reviews yesterday",
+        "reviewed",
+        "has reviewed yesterday",
+        "review"
+      ],
+      "answer": 3,
+      "explanation": "It is important that…可用mandative subjunctive，动词用原形review。",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-05",
+      "exam": "GAOKAO",
+      "topic": "完形填空",
+      "type": "cloze",
+      "prompt": "Which word best completes blank (1)?",
+      "options": [
+        "ignored",
+        "established",
+        "repeatedly broke",
+        "compared"
+      ],
+      "answer": 1,
+      "explanation": "establish a rule 建立规则，结合项目初创情境。",
+      "context": "A school introduced a bicycle library so students could borrow bicycles for short trips. The organisers first ____ (1) a rule that each bicycle had to be returned before sunset. When the project started, however, they discovered that several students needed bicycles to attend evening classes. Instead of insisting on the original arrangement, the organisers ____ (2) to the students' suggestions and adjusted the return time. The change made the scheme more ____ (3) to students with different schedules. The volunteers also kept detailed records so they could ____ (4) the impact of the new rule.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-06",
+      "exam": "GAOKAO",
+      "topic": "完形填空",
+      "type": "cloze",
+      "prompt": "Which phrase best completes blank (2)?",
+      "options": [
+        "responded",
+        "objected",
+        "referred",
+        "resigned"
+      ],
+      "answer": 0,
+      "explanation": "后文说调整了规则，表明组织者积极回应建议，respond to。",
+      "context": "A school introduced a bicycle library so students could borrow bicycles for short trips. The organisers first ____ (1) a rule that each bicycle had to be returned before sunset. When the project started, however, they discovered that several students needed bicycles to attend evening classes. Instead of insisting on the original arrangement, the organisers ____ (2) to the students' suggestions and adjusted the return time. The change made the scheme more ____ (3) to students with different schedules. The volunteers also kept detailed records so they could ____ (4) the impact of the new rule.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-07",
+      "exam": "GAOKAO",
+      "topic": "完形填空",
+      "type": "cloze",
+      "prompt": "Which word best completes blank (3)?",
+      "options": [
+        "expensive",
+        "temporary",
+        "accessible",
+        "unrelated"
+      ],
+      "answer": 2,
+      "explanation": "accessible表示容易获得或使用，延长归还时间方便不同作息的学生。",
+      "context": "A school introduced a bicycle library so students could borrow bicycles for short trips. The organisers first ____ (1) a rule that each bicycle had to be returned before sunset. When the project started, however, they discovered that several students needed bicycles to attend evening classes. Instead of insisting on the original arrangement, the organisers ____ (2) to the students' suggestions and adjusted the return time. The change made the scheme more ____ (3) to students with different schedules. The volunteers also kept detailed records so they could ____ (4) the impact of the new rule.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-08",
+      "exam": "GAOKAO",
+      "topic": "完形填空",
+      "type": "cloze",
+      "prompt": "Which word best completes blank (4)?",
+      "options": [
+        "pretend",
+        "invent",
+        "postpone",
+        "assess"
+      ],
+      "answer": 3,
+      "explanation": "assess the impact 评估影响，详细记录为评估提供依据。",
+      "context": "A school introduced a bicycle library so students could borrow bicycles for short trips. The organisers first ____ (1) a rule that each bicycle had to be returned before sunset. When the project started, however, they discovered that several students needed bicycles to attend evening classes. Instead of insisting on the original arrangement, the organisers ____ (2) to the students' suggestions and adjusted the return time. The change made the scheme more ____ (3) to students with different schedules. The volunteers also kept detailed records so they could ____ (4) the impact of the new rule.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-09",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "What caused the organisers to add demonstrations?",
+      "options": [
+        "Visitors complained about waiting times.",
+        "Children showed curiosity about how things worked.",
+        "Volunteers were unable to repair lamps.",
+        "The club received a request from local shops."
+      ],
+      "answer": 1,
+      "explanation": "第三、四句说明儿童询问物品原理，组织者因此加入演示。",
+      "context": "The neighbourhood repair club began with a simple idea: residents would meet once a month to fix things they might otherwise throw away. At first, volunteers concentrated on broken lamps and torn bags. Soon, children started bringing in toys and asking how each object worked. The organisers decided to add short demonstrations, so that visitors could learn basic repair skills rather than merely have their belongings fixed. The club does not guarantee that every object can be saved. Its founders argue that learning to identify a problem is already valuable. They hope that, over time, residents will become more confident about maintaining their own possessions.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-10",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "Why do the founders regard problem identification as valuable?",
+      "options": [
+        "It teaches people a useful step even if a repair fails.",
+        "It guarantees that objects will eventually be saved.",
+        "It reduces the cost of replacing all the objects.",
+        "It allows the club to stop offering repair services."
+      ],
+      "answer": 0,
+      "explanation": "倒数第二句说明并非每件物品能修好，但找到问题本身也有价值。",
+      "context": "The neighbourhood repair club began with a simple idea: residents would meet once a month to fix things they might otherwise throw away. At first, volunteers concentrated on broken lamps and torn bags. Soon, children started bringing in toys and asking how each object worked. The organisers decided to add short demonstrations, so that visitors could learn basic repair skills rather than merely have their belongings fixed. The club does not guarantee that every object can be saved. Its founders argue that learning to identify a problem is already valuable. They hope that, over time, residents will become more confident about maintaining their own possessions.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-11",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "Which best describes the founders' goal?",
+      "options": [
+        "To sell repaired goods to support local schools.",
+        "To establish an electronics training company.",
+        "To help residents gain confidence in caring for their belongings.",
+        "To provide permanent free replacement products."
+      ],
+      "answer": 2,
+      "explanation": "末句直接说明希望增强居民自主维护物品的信心。",
+      "context": "The neighbourhood repair club began with a simple idea: residents would meet once a month to fix things they might otherwise throw away. At first, volunteers concentrated on broken lamps and torn bags. Soon, children started bringing in toys and asking how each object worked. The organisers decided to add short demonstrations, so that visitors could learn basic repair skills rather than merely have their belongings fixed. The club does not guarantee that every object can be saved. Its founders argue that learning to identify a problem is already valuable. They hope that, over time, residents will become more confident about maintaining their own possessions.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-12",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "The passage is mainly about ______.",
+      "options": [
+        "why most household objects cannot be repaired",
+        "the financial benefits of selling old toys",
+        "the dangers of teaching children practical skills",
+        "a repair club that promotes practical learning"
+      ],
+      "answer": 3,
+      "explanation": "全文从社群修理活动发展为技能学习，最后强调自主维护。",
+      "context": "The neighbourhood repair club began with a simple idea: residents would meet once a month to fix things they might otherwise throw away. At first, volunteers concentrated on broken lamps and torn bags. Soon, children started bringing in toys and asking how each object worked. The organisers decided to add short demonstrations, so that visitors could learn basic repair skills rather than merely have their belongings fixed. The club does not guarantee that every object can be saved. Its founders argue that learning to identify a problem is already valuable. They hope that, over time, residents will become more confident about maintaining their own possessions.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-13",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "A nine-year-old and her father can attend which workshop without bringing any equipment?",
+      "options": [
+        "Pond-life survey",
+        "Bird observation",
+        "Recycled-paper making",
+        "Nature photography"
+      ],
+      "answer": 2,
+      "explanation": "造纸活动年龄8岁以上，材料提供；儿童未满12岁须成人陪同。",
+      "context": "Riverside Nature Centre: Weekend workshops\nSaturday 09:30–11:00 Bird observation (ages 10+, bring a notebook)\nSaturday 14:00–15:30 Recycled-paper making (ages 8+, materials supplied)\nSunday 10:00–11:30 Pond-life survey (ages 12+, outdoor footwear required)\nSunday 14:00–15:00 Nature photography (all ages, bring a phone or camera)\nRegistration closes at 18:00 on Friday. Places are limited to 16 per activity. All workshops cost ¥20 per participant, except bird observation, which is free. Children under 12 must attend with an adult. The centre cancels outdoor workshops when heavy rain is forecast and offers either a replacement session or a full refund.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-14",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "How much would two eligible participants pay for bird observation together?",
+      "options": [
+        "¥0",
+        "¥20",
+        "¥30",
+        "¥40"
+      ],
+      "answer": 0,
+      "explanation": "公告明确鸟类观察免费，因此两人都无需付费。",
+      "context": "Riverside Nature Centre: Weekend workshops\nSaturday 09:30–11:00 Bird observation (ages 10+, bring a notebook)\nSaturday 14:00–15:30 Recycled-paper making (ages 8+, materials supplied)\nSunday 10:00–11:30 Pond-life survey (ages 12+, outdoor footwear required)\nSunday 14:00–15:00 Nature photography (all ages, bring a phone or camera)\nRegistration closes at 18:00 on Friday. Places are limited to 16 per activity. All workshops cost ¥20 per participant, except bird observation, which is free. Children under 12 must attend with an adult. The centre cancels outdoor workshops when heavy rain is forecast and offers either a replacement session or a full refund.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-15",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "What should a registered participant expect if heavy rain leads to the cancellation of the pond-life survey?",
+      "options": [
+        "A partial refund only.",
+        "A replacement session or a full refund.",
+        "Automatic admission to photography.",
+        "An obligation to buy new footwear."
+      ],
+      "answer": 1,
+      "explanation": "最后一句说明户外活动遇大雨取消时提供改期或全额退款。",
+      "context": "Riverside Nature Centre: Weekend workshops\nSaturday 09:30–11:00 Bird observation (ages 10+, bring a notebook)\nSaturday 14:00–15:30 Recycled-paper making (ages 8+, materials supplied)\nSunday 10:00–11:30 Pond-life survey (ages 12+, outdoor footwear required)\nSunday 14:00–15:00 Nature photography (all ages, bring a phone or camera)\nRegistration closes at 18:00 on Friday. Places are limited to 16 per activity. All workshops cost ¥20 per participant, except bird observation, which is free. Children under 12 must attend with an adult. The centre cancels outdoor workshops when heavy rain is forecast and offers either a replacement session or a full refund.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "gaokao-expanded-16",
+      "exam": "GAOKAO",
+      "topic": "阅读理解",
+      "type": "reading",
+      "prompt": "Which registration is not accepted under the stated conditions?",
+      "options": [
+        "One eligible visitor registering Thursday.",
+        "Two eligible visitors registering Friday at 17:30, if places are available.",
+        "An eleven-year-old with an adult registering for photography before the deadline.",
+        "An eligible visitor registering Saturday at 08:00."
+      ],
+      "answer": 3,
+      "explanation": "注册截止周五18点，周六上午已过截止时间。",
+      "context": "Riverside Nature Centre: Weekend workshops\nSaturday 09:30–11:00 Bird observation (ages 10+, bring a notebook)\nSaturday 14:00–15:30 Recycled-paper making (ages 8+, materials supplied)\nSunday 10:00–11:30 Pond-life survey (ages 12+, outdoor footwear required)\nSunday 14:00–15:00 Nature photography (all ages, bring a phone or camera)\nRegistration closes at 18:00 on Friday. Places are limited to 16 per activity. All workshops cost ¥20 per participant, except bird observation, which is free. Children under 12 must attend with an adult. The centre cancels outdoor workshops when heavy rain is forecast and offers either a replacement session or a full refund.",
+      "sourceId": "skills-expanded-gaokao"
+    },
+    {
+      "id": "intl-bec-practice-01",
+      "exam": "BEC",
+      "topic": "通知与安排",
+      "prompt": "What action must staff take before Friday afternoon?",
+      "options": [
+        "Move their computers to another room.",
+        "Copy locally stored documents to the shared drive.",
+        "Install the new system themselves.",
+        "Leave the office before noon."
+      ],
+      "answer": 1,
+      "explanation": "通知明确要求在周五下午之前把本地文档复制到共享盘，并没有要求搬设备、安装或提前离开。",
+      "context": "IT NOTICE: The network will be unavailable from 16:00 on Friday while our engineers replace a faulty switch. Employees should copy any documents kept only on their own computers to the shared drive by 15:00. The office will remain open as usual.",
+      "type": "reading",
+      "level": "B1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-02",
+      "exam": "BEC",
+      "topic": "商务邮件",
+      "prompt": "Why has the supplier contacted its client?",
+      "options": [
+        "To propose a later date for all deliveries.",
+        "To cancel the order.",
+        "To obtain permission for a partial shipment.",
+        "To request a higher deposit."
+      ],
+      "answer": 2,
+      "explanation": "一部分货已经备齐，供应商需客户确认是否允许先发这一部分；剩余货物仍按承诺日期前完成。",
+      "context": "Dear Ms Lin, We have 60 of the 100 units ready for dispatch. The remaining 40 will be completed on Wednesday, still within the agreed deadline. Please confirm whether you would like us to send the first batch today or hold it until the full order is available. Regards, PartsCo.",
+      "type": "reading",
+      "level": "B1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-03",
+      "exam": "BEC",
+      "topic": "商务词汇",
+      "prompt": "If the customer settles the invoice within ten working days, they will be ______ to a 2% discount.",
+      "options": [
+        "liable",
+        "subject",
+        "responsible",
+        "entitled"
+      ],
+      "answer": 3,
+      "explanation": "be entitled to 表示有权获得；subject to 是受制于，liable to 常表示可能发生或承担法律义务，responsible for 才是常用搭配。",
+      "level": "B1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-04",
+      "exam": "BEC",
+      "topic": "商务词汇",
+      "prompt": "Which expression best completes the message? We apologise for the delay and will ______ you with an updated delivery schedule by tomorrow.",
+      "options": [
+        "supply",
+        "borrow",
+        "apply",
+        "dispatch"
+      ],
+      "answer": 0,
+      "explanation": "supply somebody with something 表示为某人提供某物。其余动词不能自然表示提供一份新的交付计划。",
+      "level": "B1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-05",
+      "exam": "BEC",
+      "topic": "商务报告阅读",
+      "prompt": "What best explains why the company kept the service?",
+      "options": [
+        "It had the largest number of users.",
+        "Its costs fell sharply.",
+        "It attracted valuable new clients.",
+        "Its existing users spent less money."
+      ],
+      "answer": 2,
+      "explanation": "保留服务的理由是其能吸引高价值新客户。文章承认总体使用率偏低，因此不能把原因归结为最大用户量。",
+      "context": "The help desk's video consultation service accounts for just 8% of all enquiries and costs slightly more per session than telephone support. The pilot results, however, show that 24% of those who use video later purchase a maintenance contract, compared with 9% of telephone users. The company has decided to retain video consultations while reviewing how they are promoted.",
+      "type": "reading",
+      "level": "B2",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-06",
+      "exam": "BEC",
+      "topic": "商务报告阅读",
+      "prompt": "What does the manager's recommendation imply about the pilot?",
+      "options": [
+        "The delivery model has proved ineffective everywhere.",
+        "The method should be rolled out nationwide immediately.",
+        "The main obstacle is insufficient consumer demand.",
+        "More evidence is needed before expanding the method."
+      ],
+      "answer": 3,
+      "explanation": "经理建议延长试点并增加测试城市，意味着现有结果未足以支持全面扩展，并非彻底否定方法。",
+      "context": "The new same-day delivery model met its cost target in two of the three trial cities. In the third, fuel costs exceeded projections because routes were longer than anticipated. The operations manager recommends keeping the model in the existing locations for a further two months and testing it in one additional medium-sized city before authorising nationwide expansion.",
+      "type": "reading",
+      "level": "B2",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-07",
+      "exam": "BEC",
+      "topic": "商务搭配",
+      "prompt": "The contract states that any change to the specification must be approved in writing before it is put into ______.",
+      "options": [
+        "effect",
+        "effort",
+        "event",
+        "extent"
+      ],
+      "answer": 0,
+      "explanation": "put into effect 是固定搭配，意为正式实施。effort、event、extent 均不符合该搭配。",
+      "level": "B2",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-08",
+      "exam": "BEC",
+      "topic": "商务语言使用",
+      "prompt": "Choose the best revision of this instruction: All orders received after the deadline will be processed in the next production cycle.",
+      "options": [
+        "We process every delayed order as soon as it arrives.",
+        "Orders received late will be dealt with in the following production cycle.",
+        "The deadline is subject to the arrival of the following order.",
+        "All production cycles must be completed before orders are received."
+      ],
+      "answer": 1,
+      "explanation": "B保留了两个关键条件：超过截止时间的订单，以及下一生产周期处理。其他选项改变了时序或意义。",
+      "level": "B2",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-09",
+      "exam": "BEC",
+      "topic": "商务决策",
+      "prompt": "What is the consultant's principal concern about the incentive scheme?",
+      "options": [
+        "It pays too little to motivate any staff.",
+        "Managers lack access to sales data.",
+        "It eliminates competition between departments.",
+        "It encourages short-term results at the expense of service quality."
+      ],
+      "answer": 3,
+      "explanation": "顾问认为以单一成交量奖励，可能导致员工忽视客户实际需求和售后服务，因此核心担忧是激励错位。",
+      "context": "A retailer introduced bonuses based solely on the number of new subscriptions sold each month. Initially, subscriptions rose, but cancellations did too. An independent consultant found that some employees were recommending the most expensive package regardless of customers' needs. She argued that performance measures must also reflect whether customers remain satisfied after the sale.",
+      "type": "reading",
+      "level": "C1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-10",
+      "exam": "BEC",
+      "topic": "商务阅读推断",
+      "prompt": "Why does the author mention the disagreement between the two teams?",
+      "options": [
+        "To illustrate the difficulty of comparing results under different accounting rules.",
+        "To establish that both teams intentionally misreported their results.",
+        "To suggest that customer support costs should never be counted.",
+        "To demonstrate that outsourcing always saves money."
+      ],
+      "answer": 0,
+      "explanation": "团队对同一业务的成本核算范围不一致，作者用这一例子说明直接比较两个统计数字会误导。",
+      "context": "When a company assessed the cost of outsourcing customer support, the finance team included contract fees and transition expenses. The sales team, by contrast, counted contract fees alone, claiming a much greater saving. Rather than resolve the discrepancy by averaging the two estimates, the author of the review proposed agreeing on a common set of cost categories first.",
+      "type": "reading",
+      "level": "C1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-11",
+      "exam": "BEC",
+      "topic": "商务词汇",
+      "prompt": "The board will approve a new factory only if management can demonstrate that projected demand is ______ with the proposed capacity.",
+      "options": [
+        "consecutive",
+        "proportional",
+        "commensurate",
+        "conventional"
+      ],
+      "answer": 2,
+      "explanation": "commensurate with 意为与……相称、相匹配；这里是预计需求与产能是否匹配。注意 proportional 通常与 to 搭配。",
+      "level": "C1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-bec-practice-12",
+      "exam": "BEC",
+      "topic": "正式商务书面表达",
+      "prompt": "Which sentence is the most appropriate opening of a formal email requesting clarification of a contractual clause?",
+      "options": [
+        "I would be grateful if you could clarify how clause 8 applies to renewal of the agreement.",
+        "Hey, what's clause 8 getting at?",
+        "Clause 8 is pointless, so I have decided not to read it.",
+        "I expect you to rewrite the whole contract today."
+      ],
+      "answer": 0,
+      "explanation": "A礼貌而明确地说明请求和所需说明的具体问题；其他表达要么过于随意，要么敌对或扩大了请求范围。",
+      "level": "C1",
+      "sourceId": "skills-expanded-bec"
+    },
+    {
+      "id": "intl-ielts-practice-01",
+      "exam": "IELTS",
+      "topic": "学术阅读·主旨",
+      "prompt": "What is the main purpose of the passage?",
+      "options": [
+        "To argue against all electric buses.",
+        "To compare two manufacturers' advertising claims.",
+        "To explain why a study assessed charging patterns as well as battery size.",
+        "To recommend that every bus be replaced immediately."
+      ],
+      "answer": 2,
+      "explanation": "文章的研究重点是实际路线与充电机会，说明更大电池并不自动带来最佳结果。",
+      "context": "A transport research team compared electric bus routes of similar length. Instead of ranking buses solely by battery capacity, the researchers measured departures, time spent at terminals and access to chargers. They found that buses with smaller batteries could serve some routes effectively if a terminal had suitable charging facilities. A larger battery was still preferable on routes with few charging opportunities.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-02",
+      "exam": "IELTS",
+      "topic": "学术阅读·细节",
+      "prompt": "According to the passage, why were the evening observations important?",
+      "options": [
+        "They allowed researchers to calculate residents' wages.",
+        "They confirmed that weather had no effect on mobility.",
+        "They proved most riders never used buses.",
+        "They revealed a difference that daytime measurements had missed."
+      ],
+      "answer": 3,
+      "explanation": "研究者补充夜间观察，正是为了发现白天数据遗漏的行为差异。",
+      "context": "Researchers estimated travel patterns in a university district using morning and afternoon surveys. Critics noted that evening students were not included in the initial sample. A subsequent round of observations after 19:00 showed that bicycle use declined sharply after dark, whereas bus use remained stable. Including evening data changed the team's estimate of demand for safer cycle paths.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-03",
+      "exam": "IELTS",
+      "topic": "学术阅读·推断",
+      "prompt": "Which conclusion can reasonably be drawn from the experiment?",
+      "options": [
+        "Visual feedback may help learners detect pronunciation differences.",
+        "All students improved by the same amount.",
+        "Students who used feedback attained native-like pronunciation.",
+        "The experiment established that teachers are unnecessary."
+      ],
+      "answer": 0,
+      "explanation": "研究结果仅能支持视觉反馈对辨别发音差异可能有帮助，不能推断所有人改善相同、达到母语水平或教师无用。",
+      "context": "Two groups of university students practised producing vowel sounds. One group received a visual display of the acoustic difference between its pronunciation and a model; the other repeated the model without a display. On a later discrimination task, the first group showed greater average improvement. Individual results varied considerably, and the researchers did not measure long-term pronunciation performance.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-04",
+      "exam": "IELTS",
+      "topic": "学术阅读·作者观点",
+      "prompt": "What is the writer's attitude towards online open data?",
+      "options": [
+        "Enthusiastic and uncritical.",
+        "Supportive but cautious.",
+        "Completely opposed.",
+        "Indifferent."
+      ],
+      "answer": 1,
+      "explanation": "作者承认开放数据便于核验，却强调统计范围等语境说明必不可少，因此持有条件的支持态度。",
+      "context": "Publishing public-sector data online enables citizens to check many claims independently. However, an attractive chart may conceal an unexpected definition or missing observation period. A dataset becomes genuinely reusable not simply because it is downloadable, but because its scope, limitations and methods are explained. Open data should therefore remain a priority, accompanied by clearer documentation.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-05",
+      "exam": "IELTS",
+      "topic": "学术阅读·词义推断",
+      "prompt": "In the passage, the word 'buffer' refers to a feature that ______.",
+      "options": [
+        "keeps electricity production constant all day",
+        "raises the price of electricity during peak hours",
+        "detects faulty rooftop equipment",
+        "helps absorb changes between power supply and demand"
+      ],
+      "answer": 3,
+      "explanation": "buffer 在这里是缓冲作用：把多余电能存储并在需求上升时释放，不等同于恒定发电。",
+      "context": "A campus can produce more solar electricity at midday than its buildings require. Later, demand may rise while solar output falls. A battery acts as a buffer: it absorbs energy during the surplus period and releases it when demand increases. The battery does not create electricity, but helps the supply system respond to changing conditions.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-06",
+      "exam": "IELTS",
+      "topic": "学术阅读·信息定位",
+      "prompt": "Which limitation does the researcher identify?",
+      "options": [
+        "The equipment cannot measure any form of heat.",
+        "The trial involved too many participants.",
+        "The trial took place in only one type of building.",
+        "No measurements were recorded."
+      ],
+      "answer": 2,
+      "explanation": "文章指出研究场所仅为保温良好的办公室，无法判断住宅是否具有相同效果。",
+      "context": "A smart thermostat reduced energy consumption by an average of 11% in a three-month pilot conducted in well-insulated office buildings. Equipment measurements were checked weekly. The researchers caution that all the buildings in their trial had similar insulation and work schedules. It remains unclear whether households with different routines would achieve comparable savings.",
+      "type": "reading",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-07",
+      "exam": "IELTS",
+      "topic": "培训类阅读·通知",
+      "prompt": "Who needs to return to the customer service desk?",
+      "options": [
+        "A visitor buying a day ticket.",
+        "A member whose card will not open the door after renewal.",
+        "A visitor whose swimming session begins at 9:00.",
+        "A member wishing to change the date of a class."
+      ],
+      "answer": 1,
+      "explanation": "公告要求续费后刷卡仍打不开门的人返回服务台。其他人不符合这个特定条件。",
+      "context": "SPORTS CENTRE NOTICE: Annual members may renew online. Wait at least two hours before attempting entry. If your membership is active online but your card still does not unlock the entrance, take the card and your membership number to the customer service desk. Day tickets are available from the kiosk.",
+      "type": "reading",
+      "level": "General Training",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-08",
+      "exam": "IELTS",
+      "topic": "培训类阅读·工作安排",
+      "prompt": "What must employees do if the train delay prevents them from arriving before 10 am?",
+      "options": [
+        "Notify the duty supervisor directly.",
+        "Send their manager a copy of the ticket at the end of the week.",
+        "Take unpaid leave without notifying anyone.",
+        "Ask security staff for permission to enter the building."
+      ],
+      "answer": 0,
+      "explanation": "通知明确要求无法10点前到达时打电话联系值班主管，不是事后补交证明。",
+      "context": "STAFF MESSAGE: Due to maintenance work, trains to the office may be delayed next Thursday. Staff may start up to one hour later than normal. If you expect to arrive after 10 am, call the duty supervisor before your usual start time. The reception team cannot approve changes to working hours.",
+      "type": "reading",
+      "level": "General Training",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-09",
+      "exam": "IELTS",
+      "topic": "培训类阅读·消费信息",
+      "prompt": "Which condition applies to the free collection service?",
+      "options": [
+        "Only purchases over £200 qualify.",
+        "Customers must collect orders within one month.",
+        "The order must be paid when the customer arrives.",
+        "Customers must select a collection slot when ordering online."
+      ],
+      "answer": 3,
+      "explanation": "免费自提的关键条件是网上订单结算时选定时段，文中没有最低消费金额。",
+      "context": "Free shop collection is available for all online orders. Choose a collection time when you check out. You will receive a message when the goods are ready. We can hold an order for seven days after the selected appointment; please contact us if you need longer. Online orders must be paid before collection.",
+      "type": "reading",
+      "level": "General Training",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-10",
+      "exam": "IELTS",
+      "topic": "培训类阅读·制度说明",
+      "prompt": "What happens if a member cancels too late?",
+      "options": [
+        "The entire annual membership will be cancelled.",
+        "A previously used class credit will not be refunded.",
+        "A free replacement class will be assigned.",
+        "The member will be asked to pay the instructor in cash."
+      ],
+      "answer": 1,
+      "explanation": "如果距离开课不足24小时取消，已使用的课程积分不退，其他后果均未提及。",
+      "context": "You can book any class up to two weeks ahead through the centre's app. If you cancel at least 24 hours before the class, the booking credit is returned automatically. For cancellations made closer to the start time or missed classes, that credit is retained by the centre.",
+      "type": "reading",
+      "level": "General Training",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-11",
+      "exam": "IELTS",
+      "topic": "学术写作·数据表达",
+      "prompt": "A chart shows that solar generation rose from 40 GWh in 2023 to 50 GWh in 2024. Which sentence describes the relative change accurately?",
+      "options": [
+        "Solar generation increased by 10%.",
+        "Solar generation increased to 25 GWh.",
+        "Solar generation increased by 25%.",
+        "Solar generation doubled in 2024."
+      ],
+      "answer": 2,
+      "explanation": "增量为10 GWh，以原值40为基数，10÷40=25%。注意绝对增量和百分比增长的区别。",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
+    },
+    {
+      "id": "intl-ielts-practice-12",
+      "exam": "IELTS",
+      "topic": "学术写作·逻辑连贯",
+      "prompt": "Which sentence presents a clear concession before a contrasting argument?",
+      "options": [
+        "Although remote work can reduce commuting time, it may make informal workplace learning more difficult.",
+        "Remote work reduces commuting time; because therefore informal learning becomes difficult.",
+        "Remote work is beneficial, but although also finally commuters.",
+        "Even people commute; remote work could because it is."
+      ],
+      "answer": 0,
+      "explanation": "Although 从句承认远程办公的一项优势，主句提出可能的局限，形成完整清晰的让步结构。",
+      "level": "Academic",
+      "sourceId": "skills-expanded-ielts"
     }
   ],
   "lessons": [
@@ -4742,6 +6038,60 @@ window.LEARNING_CONTENT = {
       "section": "听力理解·讲座",
       "locator": "How to Read a Graph Critically；原10个提纲空格改为词组选择练习",
       "rights": "课程配套练习；词组选择并非正式考试填空题型。"
+    },
+    {
+      "id": "skills-expanded-tem8",
+      "kind": "original",
+      "label": "专八 · 专项能力训练",
+      "exam": "TEM8",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 12 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
+    },
+    {
+      "id": "skills-expanded-cet4",
+      "kind": "original",
+      "label": "四级 · 专项能力训练",
+      "exam": "CET4",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 12 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
+    },
+    {
+      "id": "skills-expanded-cet6",
+      "kind": "original",
+      "label": "六级 · 专项能力训练",
+      "exam": "CET6",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 12 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
+    },
+    {
+      "id": "skills-expanded-gaokao",
+      "kind": "original",
+      "label": "上海高考 · 专项能力训练",
+      "exam": "GAOKAO",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 16 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
+    },
+    {
+      "id": "skills-expanded-bec",
+      "kind": "original",
+      "label": "商务英语 · 专项能力训练",
+      "exam": "BEC",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 12 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
+    },
+    {
+      "id": "skills-expanded-ielts",
+      "kind": "original",
+      "label": "雅思 · 专项能力训练",
+      "exam": "IELTS",
+      "section": "词汇、阅读、语法及表达",
+      "locator": "本轮新增 12 道独立自测题",
+      "rights": "课程专项练习，非历年真题。四选一是能力训练形式，实际题型以官方考试说明为准。"
     }
   ],
   "exams": [
@@ -4786,6 +6136,1134 @@ window.LEARNING_CONTENT = {
       "label": "雅思 IELTS",
       "description": "听说读写四项；学术类与培训类阅读、写作不同。本站提供专项能力训练。",
       "sourceId": "ref-ielts"
+    }
+  ],
+  "resources": [
+    {
+      "id": "intl-bec-06",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "past-paper-source",
+      "year": "2012",
+      "title": "Business 5 Vantage 中级真题答案版",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/product/2700109537",
+      "note": "2012年出版，ISBN 9781107664654；4套真题，含答案及听力文本；音频CD另配。",
+      "rights": "正版图书，需购买或借阅；原题及录音不可公开转载。；正版购买或图书馆借阅"
+    },
+    {
+      "id": "intl-bec-07",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "past-paper-source",
+      "year": "2009",
+      "title": "Cambridge BEC 4 Vantage 历年试卷答案版",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/product/2700080362",
+      "note": "2009年出版，ISBN 9780521739269；4套真实试卷，带答案及文本，音频CD或自学包另配。",
+      "rights": "正版出版物，购买或借阅；不转载。；正版购买或图书馆借阅"
+    },
+    {
+      "id": "intl-bec-05",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "past-paper-source",
+      "year": "",
+      "title": "Cambridge English Business 5：官方历年试卷系列",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/family/2100017470",
+      "note": "初、中、高级三种《Business 5》答案版。出版社明确为真实历年考卷，具体考试年份未公开，不能把书号、出版年当成考试年。",
+      "rights": "正版出版物，购买或图书馆借阅；受版权保护。；正版购买或图书馆借阅"
+    },
+    {
+      "id": "resource-local-28",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "past-paper-source",
+      "year": "2022.9–2025.6",
+      "title": "四级真题全解＋标准预测（2025.12版）",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/detail?id=4149",
+      "note": "12套真题、3套预测、解析、听力原文和阅读译文",
+      "rights": "商业出版物"
+    },
+    {
+      "id": "resource-local-30",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "past-paper-source",
+      "year": "2022.6–2024.12",
+      "title": "四级真题全解＋标准预测（2025.6版）",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/detail?id=4081",
+      "note": "12套真题、3套预测及解析，另有分项技巧",
+      "rights": "商业出版物"
+    },
+    {
+      "id": "resource-local-25",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "past-paper-source",
+      "year": "2023.12–2026.6",
+      "title": "四级真题全解＋标准预测（2026.12版）",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/detail?id=4269",
+      "note": "12套真题、3套预测、解析及听力原文，ISBN978-7-5213-7054-6",
+      "rights": "商业出版物，购书或图书馆获取"
+    },
+    {
+      "id": "resource-local-27",
+      "exams": [
+        "CET6"
+      ],
+      "kind": "past-paper-source",
+      "year": "2026版",
+      "title": "六级真题全解＋标准预测（2026.12版）",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/detail?categoryId=10075&detailType=1&id=4270&seriesId=11251",
+      "note": "11套近年真题、2套预测、解析及听力原文；未核实逐年范围",
+      "rights": "商业出版物，购书或图书馆获取"
+    },
+    {
+      "id": "gaokao-past-2015",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "past-paper-source",
+      "year": "2013–2015",
+      "title": "2015上海卷试题及答案要点、2013–2015英语听力汇编（官方出版信息）",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/08000/20160422/1749.html",
+      "note": "第2问明确列出两册官方历史汇编，已出版；不是2026现行格式，网页不含完整原卷，现有库存未确认。",
+      "rights": "正式纸质出版物，可检索图书馆或正规渠道；不转载"
+    },
+    {
+      "id": "intl-ielts-21",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "past-paper-source",
+      "year": "2026",
+      "title": "Cambridge IELTS 21 Academic（2026）",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/product/2700255600",
+      "note": "2026-07-16出版，ISBN 9781009826723；四套官方出版试卷，附答案解析、音频资源、写作示例和口语视频；出版年并非各套施考年。",
+      "rights": "正版纸书及数字包；购买或借阅，禁止无授权转载。；正版购买或图书馆借阅"
+    },
+    {
+      "id": "intl-ielts-22",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "past-paper-source",
+      "year": "2026",
+      "title": "Cambridge IELTS 21 General Training（2026）",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/product/2700255601",
+      "note": "2026-07-16出版，ISBN 9781009826730；四套官方出版试卷，配套答案、音频、写作例文与口语示范；非具体年份考场回忆。",
+      "rights": "正版纸书及数字包；购买或借阅，不转载。；正版购买或图书馆借阅"
+    },
+    {
+      "id": "resource-local-06",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "past-paper-source",
+      "year": "2016–2025",
+      "title": "2026版专四全真试题集",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/user/Listen/BookDetail.aspx?bookid=4983",
+      "note": "九套独家授权真题、官方参考答案、听力文字及配套音频，ISBN9787544687652",
+      "rights": "购书/兑换码或购买音频"
+    },
+    {
+      "id": "resource-local-10",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "past-paper-source",
+      "year": "更新至2025（出版目录）",
+      "title": "专四随身练：真题实战",
+      "provider": "外教社WE Learn",
+      "url": "https://welearn.sflep.com/course/courseinfo.aspx?cid=568",
+      "note": "在线真题练习及讲解；套数说明不一致，不标精确数量",
+      "rights": "付费或课程授权"
+    },
+    {
+      "id": "resource-local-15",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "past-paper-source",
+      "year": "2016–2024",
+      "title": "2025版专八全真试题集",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/user/Listen/BookDetail.aspx?bookid=4917",
+      "note": "八套独家授权真题、答案和录音文字，ISBN9787544685818",
+      "rights": "正版书及配套音频"
+    },
+    {
+      "id": "resource-local-14",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "past-paper-source",
+      "year": "2026版",
+      "title": "2026版专八全真试题集配套入口",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/User/Listen/BookDetail.aspx?bookid=5044",
+      "note": "测试委员会著，ISBN9787544689458；未核实覆盖真题年份",
+      "rights": "正版书、兑换码或购买音频"
+    },
+    {
+      "id": "intl-bec-02",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "BEC B1 初级：完整官方样卷及答案",
+      "provider": "Cambridge English 中国",
+      "url": "https://www.cambridgeenglish.cn/exams-and-tests/qualifications/business/business-preliminary/preparation/",
+      "note": "免费纸笔样卷，听力录音及文本、听读答案、口语任务；写作有示例与考官评语。另有旧版机考示例，注明需Firefox。",
+      "rights": "官方样题，原站练习或下载；本站不转载。；原站访问"
+    },
+    {
+      "id": "intl-bec-03",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "BEC B2 中级：完整官方样卷及答案",
+      "provider": "Cambridge English 中国",
+      "url": "https://www.cambridgeenglish.cn/exams-and-tests/qualifications/business/business-vantage/preparation/",
+      "note": "免费样卷四科俱全；听力录音、听力文本、阅读及听力答案，口语评分量表、写作范例与考官意见。另有Firefox机考示例。",
+      "rights": "官方样题，原站练习或下载；本站不转载。；原站访问"
+    },
+    {
+      "id": "intl-bec-04",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "BEC C1 高级：完整官方样卷及答案",
+      "provider": "Cambridge English 中国",
+      "url": "https://www.cambridgeenglish.cn/exams-and-tests/qualifications/business/business-higher/preparation/",
+      "note": "免费纸笔及旧版机考样题，听、读答案、听力录音及文本、写作示例、口语任务及评价标准。机考样例标注需Firefox。",
+      "rights": "官方样题，原站练习或下载；本站不转载。；原站访问"
+    },
+    {
+      "id": "resource-local-23",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "sample",
+      "year": "2016",
+      "title": "四级官方口试样卷",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=169",
+      "note": "大纲PDF第169页起",
+      "rights": "公开原件链接"
+    },
+    {
+      "id": "resource-local-21",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "sample",
+      "year": "2016",
+      "title": "四级官方笔试样卷（含全部题型）",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=150",
+      "note": "大纲PDF第150页起，官方样卷，非某年度真题",
+      "rights": "公开原件链接，未核实转载许可"
+    },
+    {
+      "id": "resource-local-24",
+      "exams": [
+        "CET6"
+      ],
+      "kind": "sample",
+      "year": "2016",
+      "title": "六级官方口试样卷",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=192",
+      "note": "大纲PDF第192页起",
+      "rights": "公开原件链接"
+    },
+    {
+      "id": "resource-local-22",
+      "exams": [
+        "CET6"
+      ],
+      "kind": "sample",
+      "year": "2016",
+      "title": "六级官方笔试样卷（含全部题型）",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=172",
+      "note": "大纲PDF第172页起，官方样卷",
+      "rights": "公开原件链接"
+    },
+    {
+      "id": "gaokao-sample-2014",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "sample",
+      "year": "2014",
+      "title": "2014上海高考英语听力试运转试卷",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20140422/4191.html",
+      "note": "官方公开旧版英语听力试运转纸笔样卷；不是当年实考卷，也不是2025后机考格式。",
+      "rights": "官方公开网页可阅读；未核查授权，不全文复制"
+    },
+    {
+      "id": "intl-ielts-19",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "IDP 免费听力练习与考试技巧",
+      "provider": "IDP IELTS",
+      "url": "https://ielts.idp.com/prepare/free-practice-tests/listening",
+      "note": "官方听力备考材料、题型和技巧，含机考练习入口。",
+      "rights": "请在官方站点体验；不转载。；原站访问"
+    },
+    {
+      "id": "intl-ielts-10",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "IELTS Academic 学术类官方样题与答案",
+      "provider": "IELTS Partners",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+      "note": "按听说读写及不同题型组织的免费样题，听力录音与答案；阅读答案；写作作答示例；口语题例。另有机考熟悉练习。",
+      "rights": "个人非商业使用；复制到独立网站或修改需书面同意。；原站访问"
+    },
+    {
+      "id": "intl-ielts-11",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "IELTS General Training 培训类官方样题",
+      "provider": "IELTS Partners",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/general-training-test",
+      "note": "培训类阅读、书信及议论文写作，听说与学术类相同；原站配套答案及作答示例。",
+      "rights": "个人非商业使用；公开转载或改编需书面同意。；原站访问"
+    },
+    {
+      "id": "resource-sample-ielts",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "IELTS 官方练习样题入口",
+      "provider": "官方考试机构",
+      "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions",
+      "note": "官方说明或公开样题入口。",
+      "rights": "链接原出处，按原站权限访问。"
+    },
+    {
+      "id": "intl-bec-08",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "B2 Business Vantage Trainer：六套练习卷",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://assets.cambridge.org/97811087/16505/frontmatter/9781108716505_frontmatter.pdf",
+      "note": "官方出版物目录及版本信息，ISBN 9781108716505；6套练习题，有答题指南、答案及资源获取说明。此链接为版权页及目录，非全书。",
+      "rights": "可查阅出版社提供的目录；整本须获得正版访问。；原站访问"
+    },
+    {
+      "id": "gaokao-mock-25-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "mock",
+      "year": "2025",
+      "title": "2025秋考外语听说在线模拟练习说明",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20250509/19320.html",
+      "note": "听力和听说机考模拟练习，考生账户限定；该届开放期已过。",
+      "rights": "通知公开；受限系统不转载"
+    },
+    {
+      "id": "gaokao-mock-26-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "mock",
+      "year": "2026",
+      "title": "2026秋考外语听说线上模拟练习",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/08000/20260508/20219.html",
+      "note": "官方模拟系统上线通知，供了解流程和评分反馈；该届开放期已过。",
+      "rights": "官方通知公开；受限系统不转载"
+    },
+    {
+      "id": "gaokao-mock-27",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "mock",
+      "year": "2027",
+      "title": "2027春考外语听说在线模拟练习",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/08000/20261207/20735.html",
+      "note": "每语种5套，每套5次；2026-12-10至2027-01-10 18:00开放；听力正确率、英语听说等第反馈。",
+      "rights": "仅资格审核通过的考生登录，不抓取受限题库"
+    },
+    {
+      "id": "gaokao-book-intensive",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "mock",
+      "year": "2026",
+      "title": "精编高中英语教学与评估（2026年2月版）",
+      "provider": "上海科技教育出版社",
+      "url": "https://sste.com/subbooks10/3404.html",
+      "note": "考前强化笔试、听力与听说模拟，配套二维码。",
+      "rights": "正版出版物，需按出版商方式获取"
+    },
+    {
+      "id": "gaokao-book-2026",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "mock",
+      "year": "2026",
+      "title": "高中英语教学与评估（2026年9月版）",
+      "provider": "上海科技教育出版社",
+      "url": "https://sste.com/subbooks2/3528.html",
+      "note": "专项笔试、听说机考、全真模拟卷及参考答案；书附二维码，前三套口试题免费，其余按书指引解锁。",
+      "rights": "正版教辅书及平台，链接目录，不转载题文"
+    },
+    {
+      "id": "intl-ielts-16",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "BC 官方 IELTS Familiarisation 机考熟悉测试",
+      "provider": "British Council",
+      "url": "https://takeielts.britishcouncil.org/en-gb/prepare/ielts-free-practice-mock-tests/ielts-familiarisation-test",
+      "note": "模拟真实界面，学术与培训类均有；听力阅读可获结果，写作口语不自动正式评分。部分地域页面需选择地区。",
+      "rights": "免费原站使用；非真题，非正式有效成绩。；原站访问"
+    },
+    {
+      "id": "intl-ielts-20",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "IDP 官方雅思练习资源目录",
+      "provider": "IDP IELTS",
+      "url": "https://ielts.idp.com/prepare/practice-tests/",
+      "note": "雅思备考训练、样题、练习及各技能指导入口。",
+      "rights": "部分资源需注册或付费；不转载。；原站访问"
+    },
+    {
+      "id": "intl-ielts-18",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "IELTS Ready 与 Premium 中国官方入口",
+      "provider": "British Council 中国雅思",
+      "url": "https://www.chinaielts.org/prepare/ielts-ready-premium",
+      "note": "基础版含2套全科模考，Premium含40套模考及专项训练；报名符合条件的BC考试可解锁，具体条件以原站为准。",
+      "rights": "注册使用，部分付费或随报名解锁；不转载。；部分免费，部分有条件解锁"
+    },
+    {
+      "id": "intl-ielts-15",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "英国文化教育协会：培训类四科练习与模考",
+      "provider": "British Council",
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training",
+      "note": "General Training听、读、写、说专项练习及模拟入口，适合工作与移民用途。",
+      "rights": "免费原站练习；不转载。；原站访问"
+    },
+    {
+      "id": "intl-ielts-14",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "英国文化教育协会：学术类四科练习与模考",
+      "provider": "British Council",
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic",
+      "note": "Academic听说读写样题练习入口，包括答案及相关题型练习。",
+      "rights": "免费原站练习；不转载。；原站访问"
+    },
+    {
+      "id": "intl-ielts-17",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "雅思模拟试题：中国官方入口",
+      "provider": "British Council 中国雅思",
+      "url": "https://www.chinaielts.org/prepare/ielts-practice-tests",
+      "note": "中文资源导航，提供机考模拟试题及操作体验，也包含生活技能类考试模拟。",
+      "rights": "官方原站使用；不转载。；原站访问"
+    },
+    {
+      "id": "resource-local-07",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "mock",
+      "year": "2021–2023（附真题）",
+      "title": "专四第3版模拟试题集",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/user/Listen/BookDetail.aspx?bookid=4823",
+      "note": "八套模拟、三套真题、解析录音，ISBN9787544684781",
+      "rights": "正版书及配套音频"
+    },
+    {
+      "id": "resource-local-12",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "专四随身练：单项突破A",
+      "provider": "外教社WE Learn",
+      "url": "https://welearn.sflep.com/course/courseinfo.aspx?cid=571",
+      "note": "130分钟诊断及六题型练习",
+      "rights": "付费或课程授权"
+    },
+    {
+      "id": "resource-local-13",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "专四随身练：单项突破B",
+      "provider": "外教社WE Learn",
+      "url": "https://welearn.sflep.com/course/courseinfo.aspx?cid=570",
+      "note": "六题型60个练习及语言知识、完形讲解",
+      "rights": "付费或课程授权"
+    },
+    {
+      "id": "resource-local-11",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "mock",
+      "year": "",
+      "title": "专四随身练：模拟演练",
+      "provider": "外教社WE Learn",
+      "url": "https://welearn.sflep.com/course/courseinfo.aspx?cid=569",
+      "note": "五套专项、五套模拟与阅读写作讲解",
+      "rights": "付费或课程授权"
+    },
+    {
+      "id": "resource-local-16",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "mock",
+      "year": "2022–2024（附真题）",
+      "title": "专八模拟试题集第3版",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/User/Listen/BookDetail.aspx?bookid=4916",
+      "note": "八套模拟和三年真题，解析、范文及录音，ISBN9787544685610",
+      "rights": "正版书及音频"
+    },
+    {
+      "id": "resource-local-29",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "audio",
+      "year": "2025",
+      "title": "四级2025.12版真题录音配套入口",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/support/bookinfo?id=4149",
+      "note": "配套MP3录音入口",
+      "rights": "按出版社规则使用，可能需登录"
+    },
+    {
+      "id": "resource-local-31",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "audio",
+      "year": "2025",
+      "title": "四级2025.6版听力配套资源",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/support/bookinfo?id=4081",
+      "note": "教材配套资源入口",
+      "rights": "按出版社认证要求访问"
+    },
+    {
+      "id": "resource-local-26",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "audio",
+      "year": "2026",
+      "title": "四级真题全解配套听力（2026.12版）",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/book/support/bookinfo?categoryId=10075&id=4269&seriesId=11250",
+      "note": "出版社配套四级听力资源",
+      "rights": "可能需教师认证或登录"
+    },
+    {
+      "id": "resource-local-09",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "audio",
+      "year": "",
+      "title": "专四听写与听力理解第3版",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/user/Listen/BookDetail.aspx?bookid=5004",
+      "note": "听写、讲座、会话专项，ISBN9787544687959",
+      "rights": "正版书及音频"
+    },
+    {
+      "id": "resource-local-18",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "audio",
+      "year": "",
+      "title": "专八听力理解第2版",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/User/Listen/BookDetail.aspx?bookid=5063",
+      "note": "讲座与访谈会话训练，ISBN9787544689687",
+      "rights": "正版书及配套音频"
+    },
+    {
+      "id": "intl-ielts-13",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "answer",
+      "year": "",
+      "title": "IELTS 各科评分及官方写作口语标准",
+      "provider": "IELTS Partners",
+      "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "note": "提供分数换算示例、写作和口语评分标准；具体某次考试原始分要求可能变化。",
+      "rights": "链接评分标准原文；不可未经许可转载。；原站访问"
+    },
+    {
+      "id": "intl-bec-09",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "strategy",
+      "year": "",
+      "title": "Business Benchmark 第二版备考课程教师用书",
+      "provider": "Cambridge University Press & Assessment",
+      "url": "https://shop.cambridge.org/english/product/2700109409",
+      "note": "商务语境课程活动、答案、听力文本及其与BEC中级考试的对应说明。适合教师作课内训练参考。",
+      "rights": "正版配套出版物；购买或借阅，不转载。；原站访问"
+    },
+    {
+      "id": "resource-local-38",
+      "exams": [
+        "CET4",
+        "CET6"
+      ],
+      "kind": "strategy",
+      "year": "2026",
+      "title": "四六级写作题型与范文点评",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/contents/513622869788463104?type=1",
+      "note": "审题、构思、体裁和例文点评",
+      "rights": "公开阅读，题文不转载"
+    },
+    {
+      "id": "resource-local-36",
+      "exams": [
+        "CET4",
+        "CET6"
+      ],
+      "kind": "strategy",
+      "year": "2026",
+      "title": "四六级听力题型与应试策略",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/contents/513631207414697984?type=1",
+      "note": "新闻、长对话、篇章和学术讲座策略",
+      "rights": "公开阅读"
+    },
+    {
+      "id": "resource-local-37",
+      "exams": [
+        "CET4",
+        "CET6"
+      ],
+      "kind": "strategy",
+      "year": "2025",
+      "title": "四六级阅读题型及定位方法",
+      "provider": "外研社",
+      "url": "https://heep.fltrp.com/contents/447561783012626432?type=1",
+      "note": "选词填空、信息匹配、仔细阅读",
+      "rights": "公开阅读"
+    },
+    {
+      "id": "gaokao-analysis-22-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2022秋",
+      "title": "2022上海秋考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20220708/16505.html",
+      "note": "词汇语境、科学图文、多模态阅读和概要写作，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-23-spring",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2023春",
+      "title": "2023上海春考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02300/20230107/17136.html",
+      "note": "真实语境、多维阅读能力及语篇脉络，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-23-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2023秋",
+      "title": "2023上海秋考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20230610/17610.html",
+      "note": "细节、写作意图、主旨及思辨能力，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-24-spring",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2024春",
+      "title": "2024上海春考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02300/20240107/18127.html",
+      "note": "包含旧版听力与开放式写作、概要写作的命题分析，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-24-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2024秋",
+      "title": "2024上海秋考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20240609/18553.html",
+      "note": "信息提炼、推理、篇章组织、多体裁阅读，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-25-spring",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2025春",
+      "title": "2025上海春考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02300/20250106/19020.html",
+      "note": "语法、词汇、完形、选句、概要写作及中译英考查特点，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-25-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2025秋",
+      "title": "2025上海秋考英语试卷专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20250609/19465.html",
+      "note": "主题语境、语言能力与文体阅读、写作要求，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-26-spring",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2026春",
+      "title": "2026上海春考英语（外语一考）笔试专家评析",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02300/20260104/19984.html",
+      "note": "官方真实试卷评析，透视语篇、思辨和翻译写作，非原卷。",
+      "rights": "公开评析，链接阅读"
+    },
+    {
+      "id": "gaokao-analysis-26-fall",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "strategy",
+      "year": "2026秋",
+      "title": "2026上海秋考英语笔试专家评析",
+      "provider": "上海市教育考试院（上海黄浦政务号转载）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_33337955",
+      "note": "多模态阅读、真实交际任务、论证能力；注明来源为市教育考试院，非原卷。",
+      "rights": "官方政务号公开转载；仅链接，不复制"
+    },
+    {
+      "id": "intl-ielts-23",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "strategy",
+      "year": "",
+      "title": "雅思考试官方指南（第2版）",
+      "provider": "British Council 中国雅思",
+      "url": "https://www.chinaielts.org/prepare/official-guide",
+      "note": "中国考生中英双语指南，六套练习题，四科解题策略；有配套音频、评分讲解、口语和写作示范与评语。",
+      "rights": "正版图书及配套资源；不转载。；原站访问"
+    },
+    {
+      "id": "resource-local-03",
+      "exams": [
+        "TEM4",
+        "TEM8"
+      ],
+      "kind": "strategy",
+      "year": "",
+      "title": "TEM考试常见问题",
+      "provider": "高校外语专业教学测试办公室",
+      "url": "https://tem.fltonline.cn/?page_id=75125",
+      "note": "考试形式、答题卡及成绩规则",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-local-08",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "strategy",
+      "year": "2013–2023",
+      "title": "专四考试指南第3版",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/user/Listen/BookDetail.aspx?bookid=4774",
+      "note": "十套授权真题、技巧解析；早期卷按新题型改编，ISBN9787544684088",
+      "rights": "正版书及音频"
+    },
+    {
+      "id": "resource-local-19",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "strategy",
+      "year": "2026目录",
+      "title": "外教社专四备考书目与真题范围",
+      "provider": "上海外语教育出版社",
+      "url": "https://www.sflep.com/uploadfile/2026/0428/20260428032712306.pdf#page=56",
+      "note": "查阅授权试题集、模拟题、分项指南的ISBN和题源",
+      "rights": "公开目录"
+    },
+    {
+      "id": "resource-local-17",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "strategy",
+      "year": "2013–2023",
+      "title": "专八考试指南第2版",
+      "provider": "上海外语教育出版社",
+      "url": "https://oldaudio.sflep.com/User/Listen/BookDetail.aspx?bookid=4773",
+      "note": "十套真题及解析；早期按新题型改编，ISBN9787544684118",
+      "rights": "正版书及音频"
+    },
+    {
+      "id": "resource-local-20",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "strategy",
+      "year": "2026目录",
+      "title": "外教社专八及专四数字课程书目",
+      "provider": "上海外语教育出版社",
+      "url": "https://www.sflep.com/uploadfile/2026/0428/20260428032712306.pdf#page=57",
+      "note": "核对试题集、模拟及WE Learn课程",
+      "rights": "公开目录"
+    },
+    {
+      "id": "intl-bec-01",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "format",
+      "year": "2026",
+      "title": "BEC 剑桥商务英语考试概览",
+      "provider": "Cambridge English",
+      "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/business/",
+      "note": "B1初级、B2中级、C1高级；全球其他国家已停考，中国继续开放，自2025年每年一次。2026安排不等于2027安排。",
+      "rights": "公开信息，链接引用。；原站访问"
+    },
+    {
+      "id": "resource-ref-bec-rights",
+      "exams": [
+        "BEC"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "Cambridge English 考试规章（版权）",
+      "provider": "官方考试机构",
+      "url": "https://support.cambridgeenglish.org/hc/en-gb/articles/11821760782610-Cambridge-English-Regulations",
+      "note": "官方说明或公开样题入口。",
+      "rights": "链接原出处，按原站权限访问。"
+    },
+    {
+      "id": "resource-local-39",
+      "exams": [
+        "CET4",
+        "CET6"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "四六级官方评分与分数解释",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/folder/19081/5124-1.htm",
+      "note": "常模参照不设官方及格线，各分项比例",
+      "rights": "公开阅读"
+    },
+    {
+      "id": "resource-local-40",
+      "exams": [
+        "CET4",
+        "CET6"
+      ],
+      "kind": "format",
+      "year": "2016",
+      "title": "四六级考试大纲、词表、答题卡及评分样卷",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/folder/16113/1588-1.htm",
+      "note": "官方大纲目录，含笔试口试样卷、评分样卷",
+      "rights": "公开阅读"
+    },
+    {
+      "id": "resource-local-34",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "format",
+      "year": "2016",
+      "title": "四级口试流程及时间",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/report/16123/199-1.htm",
+      "note": "自介、朗读、问答、陈述互动",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-local-32",
+      "exams": [
+        "CET4"
+      ],
+      "kind": "format",
+      "year": "2016",
+      "title": "四级笔试结构与分值比例",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/report/16123/196-1.htm",
+      "note": "写作、听力、阅读、翻译；独立语法选择不是当前正式题型",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-local-35",
+      "exams": [
+        "CET6"
+      ],
+      "kind": "format",
+      "year": "2016",
+      "title": "六级口试流程及时间",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/report/16123/200-1.htm",
+      "note": "介绍问答、陈述讨论、追问",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-local-33",
+      "exams": [
+        "CET6"
+      ],
+      "kind": "format",
+      "year": "2016",
+      "title": "六级笔试结构与分值比例",
+      "provider": "教育部教育考试院",
+      "url": "https://cet.neea.edu.cn/html1/report/16123/201-1.htm",
+      "note": "六级写作、听力、阅读、翻译时间与分值",
+      "rights": "公开说明"
+    },
+    {
+      "id": "gaokao-format-26",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "format",
+      "year": "2026",
+      "title": "2026年上海春季考试招生实施办法",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/08000/20251118/19863.html",
+      "note": "笔试115分/105分钟、听说35分/35分钟，注意2027时长有变化。",
+      "rights": "官方公开说明，链接阅读"
+    },
+    {
+      "id": "gaokao-format-27",
+      "exams": [
+        "GAOKAO"
+      ],
+      "kind": "format",
+      "year": "2027",
+      "title": "2027年上海春季考试招生实施办法",
+      "provider": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/06300/20261105/20653.html",
+      "note": "笔试115分/105分钟，听说35分/约40分钟；总分150。",
+      "rights": "官方公开说明，链接阅读"
+    },
+    {
+      "id": "intl-ielts-12",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "IELTS Academic 考试结构说明",
+      "provider": "IELTS Partners",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+      "note": "学术类听读写说四科结构、适用场景和考试形式。",
+      "rights": "公开信息，链接引用。；原站访问"
+    },
+    {
+      "id": "resource-local-05",
+      "exams": [
+        "TEM4",
+        "TEM8"
+      ],
+      "kind": "format",
+      "year": "2027",
+      "title": "2027年TEM考试时间",
+      "provider": "高校外语专业教学测试办公室",
+      "url": "https://tem.fltonline.cn/?p=75540",
+      "note": "专四2027年6月13日；具体考务以当年通知为准",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-ref-tem4",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "TEM4 官方考试介绍与结构",
+      "provider": "官方考试机构",
+      "url": "https://tem.fltonline.cn/?p=75109",
+      "note": "官方说明或公开样题入口。",
+      "rights": "链接原出处，按原站权限访问。"
+    },
+    {
+      "id": "resource-local-01",
+      "exams": [
+        "TEM4"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "TEM4考试内容与各部分考核要求",
+      "provider": "高校外语专业教学测试办公室",
+      "url": "https://tem.fltonline.cn/?p=74688",
+      "note": "130分钟、六部分，题型、分值与语言能力要求",
+      "rights": "公开说明"
+    },
+    {
+      "id": "resource-local-04",
+      "exams": [
+        "TEM4",
+        "TEM8"
+      ],
+      "kind": "format",
+      "year": "2021",
+      "title": "TEM试卷保密与考试问答",
+      "provider": "高校外语专业教学测试办公室",
+      "url": "https://tem.fltonline.cn/?p=75416",
+      "note": "试题及参考答案列为保密材料，须通过授权渠道取得",
+      "rights": "仅链接，不转载"
+    },
+    {
+      "id": "resource-ref-tem8",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "TEM8 官方考试介绍与结构",
+      "provider": "官方考试机构",
+      "url": "https://tem.fltonline.cn/?p=75113",
+      "note": "官方说明或公开样题入口。",
+      "rights": "链接原出处，按原站权限访问。"
+    },
+    {
+      "id": "resource-local-02",
+      "exams": [
+        "TEM8"
+      ],
+      "kind": "format",
+      "year": "",
+      "title": "TEM8考试内容与各部分考核要求",
+      "provider": "高校外语专业教学测试办公室",
+      "url": "https://tem.fltonline.cn/?p=74676",
+      "note": "150分钟；听力、阅读、语言知识改错、汉译英、写作。改错非选择题。",
+      "rights": "公开说明"
+    },
+    {
+      "id": "intl-ielts-24",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "rights",
+      "year": "",
+      "title": "IELTS 版权与商标使用声明",
+      "provider": "IELTS Partners",
+      "url": "https://ielts.org/legal/ielts-copyright-and-trade-mark-statement",
+      "note": "明确网站材料限个人、非商业使用；其他网站转载、修改或商业用途需书面许可。",
+      "rights": "来源政策；不复制试题或音频。；原站访问"
     }
   ]
 };
