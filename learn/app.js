@@ -223,12 +223,17 @@ function teacherPage(){
 const resourceKinds={"past-paper-source":"历年真题入口","sample":"官方样题","mock":"模拟题与练习","audio":"听力与音频","answer":"答案解析","strategy":"命题分析与技巧","format":"考试大纲与规则","rights":"版权与使用规则"};
 function filteredResources(){
  const f=resourceFilter,needle=f.search.trim().toLowerCase();
- return C.resources.filter(r=>(f.exam==="all"||arr(r.exams).includes(f.exam))&&(f.kind==="all"||r.kind===f.kind)&&(!needle||[r.title,r.provider,r.year,r.note,resourceKinds[r.kind],...arr(r.exams).map(x=>examNames[x]||x)].join(" ").toLowerCase().includes(needle)));
+ return C.resources.filter(r=>{
+  const searchText=[r.title,r.provider,r.year,r.note,resourceKinds[r.kind],...arr(r.exams).map(x=>examNames[x]||x)].join(" ").toLowerCase();
+  const terms=needle.split(/\s+/).filter(Boolean);
+  const match=terms.every(t=>searchText.includes(t)||(/^\d{4}$/.test(t)&&[...String(r.year||"").matchAll(/(\d{4})(?:\.\d{1,2})?\s*[–—至-]\s*(\d{4})(?:\.\d{1,2})?/g)].some(m=>Number(t)>=Number(m[1])&&Number(t)<=Number(m[2]))));
+  return (f.exam==="all"||arr(r.exams).includes(f.exam))&&(f.kind==="all"||r.kind===f.kind)&&match;
+ });
 }
 function sourcesPage(){
  const exact=C.sources.filter(s=>s.kind==="verified_appearance"&&s.verified===true&&s.exam&&s.year&&s.section&&s.locator).length,rs=filteredResources();
  const kinds=Object.keys(resourceKinds),f=resourceFilter;
- const resourceCards=rs.map(r=>{const u=safeUrl(r.url);return '<article class="resource-card"><div class="tagline">'+badge(resourceKinds[r.kind]||"考试资料")+arr(r.exams).map(x=>badge(examNames[x]||x,"inactive")).join("")+'</div><h3>'+esc(r.title)+'</h3><div class="resource-meta">'+esc([r.provider,r.year].filter(Boolean).join(" · "))+'</div><p>'+esc(r.note||"")+'</p><p class="resource-access">'+esc(r.rights||"请按原站使用条件访问。")+'</p>'+(u?'<a class="resource-link" href="'+at(u)+'" target="_blank" rel="noopener noreferrer">打开原站资源 <span aria-hidden="true">↗</span></a>':"")+'</article>'}).join("");
+ const resourceCards=rs.map(r=>{const u=safeUrl(r.url);return '<article class="resource-card"><div class="tagline">'+badge(resourceKinds[r.kind]||"考试资料")+arr(r.exams).map(x=>badge(examNames[x]||x,"inactive")).join("")+'</div><h3>'+esc(r.title)+'</h3><div class="resource-meta">'+esc([r.provider,r.year].filter(Boolean).join(" · "))+'</div><p>'+esc(r.note||"")+'</p><p class="resource-access">'+esc((r.rights||"请按原站使用条件访问。").replace(/。；/g,"；"))+'</p>'+(u?'<a class="resource-link" href="'+at(u)+'" target="_blank" rel="noopener noreferrer">打开原站资源 <span aria-hidden="true">↗</span></a>':"")+'</article>'}).join("");
  return header("考试资料库","按考试、资料类型和年份查找真实试题渠道、官方样题、模拟练习及备考资源。",goButton("practice","站内自测","primary"),"EXAM RESOURCE LIBRARY")+
  '<div class="resource-summary"><div class="metric"><strong>'+C.resources.length+'</strong><span>已整理资源入口</span></div><div class="metric"><strong>'+C.resources.filter(x=>x.kind==="past-paper-source").length+'</strong><span>历年真题获取渠道</span></div><div class="metric"><strong>'+C.questions.length+'</strong><span>可直接自测的练习题</span></div></div>'+
  '<section class="panel resource-controls"><div class="resource-filters"><label class="field" for="resource-exam">考试类别<select id="resource-exam">'+option("all","全部考试",f.exam)+exams.map(id=>option(id,examNames[id],f.exam)).join("")+'</select></label><label class="field" for="resource-kind">资料类型<select id="resource-kind">'+option("all","全部资料",f.kind)+kinds.map(k=>option(k,resourceKinds[k],f.kind)).join("")+'</select></label><label class="field resource-search-field" for="resource-search">搜索名称、年份或出版社<input id="resource-search" type="search" placeholder="如 2026、专四、听力" value="'+at(f.search)+'"></label></div><p class="row-note">显示 '+rs.length+' 条资源。标注年份可能是考试年份、出版年份或适用届次，以资源说明为准；历史资料不一定适用于当前题型。</p></section>'+

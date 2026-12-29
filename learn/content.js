@@ -6478,6 +6478,32 @@ window.LEARNING_CONTENT = {
       "rights": "链接原出处，按原站权限访问。"
     },
     {
+      "id": "ielts-cn-gt-direct",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "雅思培训类官方模拟试题及答案",
+      "provider": "British Council 中国雅思",
+      "url": "https://www.chinaielts.org/prepare/ielts-practice-tests/mocks-general-training",
+      "note": "面向General Training的阅读、写作样题及听力、口语练习；附参考答案及机考体验。",
+      "rights": "官方页面公开练习，链接阅读；未取得重新发布许可。"
+    },
+    {
+      "id": "ielts-cn-academic-direct",
+      "exams": [
+        "IELTS"
+      ],
+      "kind": "sample",
+      "year": "",
+      "title": "雅思学术类官方模拟试题及答案",
+      "provider": "British Council 中国雅思",
+      "url": "https://www.chinaielts.org/prepare/ielts-practice-tests/mocks-academic",
+      "note": "按听说读写与多种题型组织官方模拟题、答案、写作参考及评分评语；包含机考体验入口。",
+      "rights": "官方页面公开练习，链接阅读；未取得重新发布许可。"
+    },
+    {
       "id": "intl-bec-08",
       "exams": [
         "BEC"
